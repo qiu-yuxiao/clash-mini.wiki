@@ -1,0 +1,33 @@
+# Welcome to the Clash Mini Wiki 🚀
+
+**Clash Mini** is a customized enhancement of **Clash Verge**, optimized for tailored workflows, enhanced 3D visual styles, and performance.
+
+> **宗旨**：极简，零门槛，开箱即用，为小白首选。
+
+---
+
+## 📖 Wiki Navigation (导航菜单)
+
+To get the most out of Clash Mini, please refer to the following guide sections:
+
+1. **[一步入门与客户端代理配置 (Getting Started & Client Configuration)](Getting-Started)**
+   Learn how to quickly import node subscriptions, configure system settings, and enable browser/client proxy settings.
+   
+2. **[六大换肤与双控制滑块指南 (Skin & Theme Guide)](Skin-and-Theme-Guide)**
+   Explore the 6 customized visual skins and master how the custom dual slider control variables (like Depth, Opacy, Glow, etc.) affect the user interface.
+   
+3. **[核心特色功能与硬核机制说明 (Advanced Features & Core Mechanics)](Advanced-Features)**
+   Detailed documentation on automatic node rotation, Allow LAN hot reloading, right-click route control, and native orphan process cleanup.
+   
+4. **[开发者手册与静默发布规范 (Developer Guide & Release SOP)](Developer-Guide)**
+   Technical manual for local verification, compilation checklist, and the one-click silent release double-track system.
+
+---
+
+## 🎨 Visual Showcase & Themes
+
+Clash Mini supports 6 unique skin styles that completely separate the visual presentation from the standard, flat appearance of other clients. Below is a preview of the Retro-3D visual style and the micro-monitoring traffic widget:
+
+* **Retro-3D Style (复古拟物风格)**: A tactile, vintage dashboard with bevel keycaps and radial gradients.
+* **Compact Traffic Widget (微缩流量计)**: Minimizing the window transforms it into a tiny desktop meter.
+* **Cyberpunk & Frosted glass (暗黑霓虹与毛玻璃)**: Dynamic neon outer borders and transparent acrylic panels.
