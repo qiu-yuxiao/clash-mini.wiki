@@ -77,7 +77,7 @@ git push origin :refs/tags/v<version>
 ```
 
 ### 第六步：升级版本号并推送 Tag
-运行发布脚本，触发 GitHub Actions 构建（*注：所有发行版本必须锁定并使用 v1.19.26 旧版内核进行打包，严禁拉取 latest 内核*）：
+运行发布脚本，触发 GitHub Actions 构建（*注：所有发行版本从现在起取消 v1.19.26 旧版内核强制绑定，默认动态拉取并使用官方最新发布的正式版内核（或 Prerelease-Alpha）进行打包发行*）：
 ```powershell
 pnpm publish-version <版本号>
 ```
