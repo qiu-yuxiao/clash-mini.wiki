@@ -6,6 +6,12 @@
 
 ---
 
+### ⚡ 终极对比：托盘挂机/后台模式下的系统资源占用 (Clash Mini vs Clash Verge)
+
+![System Resource Comparison](system_resource_comparison.png)
+
+---
+
 ## 📖 Wiki Navigation (导航菜单)
 
 To get the most out of Clash Mini, please refer to the following guide sections:
