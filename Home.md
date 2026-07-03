@@ -8,10 +8,6 @@
 
 Clash Mini 实际上是用 Clash Verge 的核心骨架（如 Tauri 系统接口调用、基础配置载入），在 90% 以上的可见用户界面和 70% 以上的后台通信守护逻辑中进行了完全的定制重写与轻量化收缩。与其说是“修改了百分之多少的函数”，不如说它是在 Clash Verge 基础上做了一次脱胎换骨的微型重构（Minimalist Rewrite）。
 
-### ⚡ 终极对比：托盘挂机/后台模式下的系统资源占用 (Clash Mini vs Clash Verge)
-
-![System Resource Comparison](system_resource_comparison.png)
-
 ---
 
 ## 📖 Wiki Navigation (导航菜单)
