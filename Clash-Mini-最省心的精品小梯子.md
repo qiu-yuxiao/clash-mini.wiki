@@ -1,12 +1,12 @@
 # Welcome to the Clash Mini Wiki 🚀
 
-【Clash Mini】 is a customized enhancement of 【Clash Verge】, optimized for tailored workflows, enhanced 3D visual styles, and performance.
+【Clash Mini】 is a customized enhancement of 【Clash Verge Rev】, optimized for tailored workflows, enhanced 3D visual styles, and performance.
 
 > **宗旨**：极简，零门槛，开箱即用，为小白首选。
 
 ---
 
-Clash Mini 实际上是用 Clash Verge 的核心骨架（如 Tauri 系统接口调用、基础配置载入），在 90% 以上的可见用户界面和 70% 以上的后台通信守护逻辑中进行了完全的定制重写与轻量化优化。与其说是“修改了百分之多少的函数”，不如说是在 Clash Verge 基础上做了一次脱胎换骨的重构。
+Clash Mini 实际上是用 Clash Verge 的核心骨架（如 Tauri 系统接口调用、基础配置载入），在 90% 以上的可见用户界面和 70% 以上的后台通信守护逻辑中进行了完全的定制重写与轻量化优化。与其说是“修改了百分之多少的函数”，不如说是在 Clash Verge Rev基础上做了一次脱胎换骨的重构。
 
 ### 系统资源占用对比（轻量模式，静止状态）
 
@@ -49,6 +49,6 @@ To get the most out of Clash Mini, please refer to the following guide sections:
 
 Clash Mini supports 6 unique skin styles that completely separate the visual presentation from the standard, flat appearance of other clients. Below is a preview of the Trump-3D visual style and the micro-monitoring traffic widget:
 
-* **Trump-3D Style (黄金拟物风格)**: A tactile, premium gold bar dashboard with golden bevel keycaps and linear reflective gradients.
+* **Trump-3D Style (川总爱黄金风格)**: A tactile, premium gold bar dashboard with golden bevel keycaps and linear reflective gradients.
 * **Compact Traffic Widget (微缩流量计)**: Minimizing the window transforms it into a tiny desktop meter.
 * **Cyberpunk & Frosted glass (暗黑霓虹与毛玻璃)**: Dynamic neon outer borders and transparent acrylic panels.
