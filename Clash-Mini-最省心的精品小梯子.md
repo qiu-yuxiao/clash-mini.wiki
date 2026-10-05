@@ -1,6 +1,6 @@
 # Welcome to the Clash Mini Wiki 🚀
 
-**Clash Mini** is a customized enhancement of **Clash Verge**, optimized for tailored workflows, enhanced 3D visual styles, and performance.
+【Clash Mini】 is a customized enhancement of 【Clash Verge】, optimized for tailored workflows, enhanced 3D visual styles, and performance.
 
 > **宗旨**：极简，零门槛，开箱即用，为小白首选。
 
