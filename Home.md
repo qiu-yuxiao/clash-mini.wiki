@@ -2,7 +2,7 @@
 
 【Clash Mini】 is a customized enhancement of 【Clash Verge Rev】, optimized for tailored workflows, enhanced 3D visual styles, and performance.
 
-> **宗旨**：极简，零门槛，开箱即用，为小白首选。
+> **宗旨**：优先保证连接不断流；极简，零门槛，开箱即用，为小白首选。
 
 ---
 
@@ -36,7 +36,7 @@ To get the most out of Clash Mini, please refer to the following guide sections:
    Learn how to quickly import node subscriptions, configure system settings, and enable browser/client proxy settings.
    
 2. **[核心特色功能与硬核机制说明 (Advanced Features & Core Mechanics)](Advanced-Features)**
-   Detailed documentation on automatic node rotation, Allow LAN hot reloading, right-click route control, and native orphan process cleanup.
+   Detailed documentation on continuity-first zero-drop self-healing, manual node rotation, Allow LAN hot reloading, right-click route control, and lightweight mode.
    
 3. **[六大换肤与双控制滑块指南 (Skin & Theme Guide)](Skin-and-Theme-Guide)**
    Explore the 6 customized visual skins and master how the custom dual slider control variables (like Depth, Opacy, Glow, etc.) affect the user interface.
