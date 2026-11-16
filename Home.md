@@ -2,12 +2,12 @@
 
 【Clash Mini】 is a customized enhancement of 【Clash Verge Rev】, optimized for tailored workflows, enhanced 3D visual styles, and performance.
 
-> **宗旨**：优先保证连接不断流；极简，零门槛，开箱即用，为小白首选。
+> **宗旨**：极简，零门槛，开箱即用，为小白首选。
 
 ---
 
 Clash Mini 实际上是用 Clash Verge 的核心骨架（如 Tauri 系统接口调用、基础配置载入），在 90% 以上的可见用户界面和 70% 以上的后台通信守护逻辑中进行了完全的定制重写与轻量化优化。与其说是“修改了百分之多少的函数”，不如说是在 Clash Verge Rev基础上做了一次脱胎换骨的重构。
-Clash Mini的所有代码均由AI Agent自动生成，并且所有代码都未经过人工审核（本人以前从未学过Rust和TypeScript）。到目前为止，开发中使用过主流大模型十余种，主流开发工具环境五，六种。
+Clash Mini的所有代码均由AI Agent自动生成，并且所有代码都未经过人工审核（本人以前也从未写过Rust和TypeScript）。到目前为止，开发中使用过主流大模型十余种，主流开发工具环境五，六种。
 
 ### 系统资源占用对比（轻量模式，静止状态）
 
